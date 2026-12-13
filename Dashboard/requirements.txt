@@ -1,0 +1,6 @@
+streamlit
+pandas
+PyAthena
+plotly
+streamlit-autorefresh
+python-dotenv
